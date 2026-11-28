@@ -1,5 +1,5 @@
 ---
-date: 2026-11-01
+date: 2026-11-28
 categories:
   - ML Engineering
 tags:
@@ -294,3 +294,6 @@ Congratulations, you can now demo any models you build!
 As always, full code available [here](https://github.com/DataDelver/modern-ml-microservices/tree/part-twelve)!
 
 ## Delve Data
+
+- Streamlit turns a plain Python script into a web UI, making it ideal for quickly demoing a model's capabilities without leaving Python
+- Low-stakes demo UIs are a great use case for LLM-assisted prototyping, since the generated result is a working starting point you can edit by hand
