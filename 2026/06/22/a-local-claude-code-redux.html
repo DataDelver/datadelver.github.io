@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Hello data delvers! It&#x27;s been some time but I&#x27;m back with more delves! In the time since my previous delve the landscape for local llm development has already shifted quite a bit so I want to come back with a refreshed setup guide!">
+        <meta name="description" content="Hello data delvers! It&#x27;s been some time but I&#x27;m back with more delves! In the time since my previous delve the landscape for local LLM development has already shifted quite a bit so I want to come back with a refreshed setup guide!">
       
       
         <meta name="author" content="chase@datadelver.com (Chase Greco)">
@@ -79,7 +79,7 @@
   
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Delve 22: A Local Claude Code Redux - DataDelver" />
-<meta property="og:description" content="Hello data delvers! It&#x27;s been some time but I&#x27;m back with more delves! In the time since my previous delve the landscape for local llm development has already shifted quite a bit so I want to come back with a refreshed setup guide!" />
+<meta property="og:description" content="Hello data delvers! It&#x27;s been some time but I&#x27;m back with more delves! In the time since my previous delve the landscape for local LLM development has already shifted quite a bit so I want to come back with a refreshed setup guide!" />
 <meta property="og:image" content="https://www.datadelver.com/assets/images/social/2026/06/22/a-local-claude-code-redux.png" />
 <meta property="og:image:type" content="image/png" />
 <meta property="og:image:width" content="1200" />
@@ -87,10 +87,10 @@
 <meta property="og:url" content="https://www.datadelver.com/2026/06/22/a-local-claude-code-redux.html" />
 <meta property="twitter:card" content="summary_large_image" />
 <meta property="twitter:title" content="Delve 22: A Local Claude Code Redux - DataDelver" />
-<meta property="twitter:description" content="Hello data delvers! It&#x27;s been some time but I&#x27;m back with more delves! In the time since my previous delve the landscape for local llm development has already shifted quite a bit so I want to come back with a refreshed setup guide!" />
+<meta property="twitter:description" content="Hello data delvers! It&#x27;s been some time but I&#x27;m back with more delves! In the time since my previous delve the landscape for local LLM development has already shifted quite a bit so I want to come back with a refreshed setup guide!" />
 <meta property="twitter:image" content="https://www.datadelver.com/assets/images/social/2026/06/22/a-local-claude-code-redux.png" />
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Delve 22: A Local Claude Code Redux","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.datadelver.com/2026/06/22/a-local-claude-code-redux.html"},"url":"https://www.datadelver.com/2026/06/22/a-local-claude-code-redux.html","description":"Hello data delvers! It's been some time but I'm back with more delves! In the time since my previous delve the landscape for local llm development has already shifted quite a bit so I want to come back with a refreshed setup guide!","datePublished":"2026-06-22T00:00:00+00:00","dateModified":"2026-11-30T01:01:19+00:00","author":{"@type":"Person","name":"Chase Greco","url":"https://www.datadelver.com/about"},"publisher":{"@type":"Organization","name":"DataDelver","logo":{"@type":"ImageObject","url":"https://www.datadelver.com/assets/images/favicon/pickaxe.webp"}},"image":["https://www.datadelver.com/assets/images/social/2026/06/22/a-local-claude-code-redux.png"],"articleSection":["AI"],"timeRequired":"PT10M"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Delve 22: A Local Claude Code Redux","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.datadelver.com/2026/06/22/a-local-claude-code-redux.html"},"url":"https://www.datadelver.com/2026/06/22/a-local-claude-code-redux.html","description":"Hello data delvers! It's been some time but I'm back with more delves! In the time since my previous delve the landscape for local LLM development has already shifted quite a bit so I want to come back with a refreshed setup guide!","datePublished":"2026-06-22T00:00:00+00:00","dateModified":"2026-11-30T06:13:54+00:00","author":{"@type":"Person","name":"Chase Greco","url":"https://www.datadelver.com/about"},"publisher":{"@type":"Organization","name":"DataDelver","logo":{"@type":"ImageObject","url":"https://www.datadelver.com/assets/images/favicon/pickaxe.webp"}},"image":["https://www.datadelver.com/assets/images/social/2026/06/22/a-local-claude-code-redux.png"],"articleSection":["AI"],"timeRequired":"PT11M"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"DataDelver","url":"https://www.datadelver.com/","description":"Exploring the labyrinth of Data Science, Machine Learning, and MLOps one delve at a time.","logo":"https://www.datadelver.com/assets/images/favicon/pickaxe.webp","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.datadelver.com/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.datadelver.com"},{"@type":"ListItem","position":2,"name":"A Local Claude Code Redux","item":"https://www.datadelver.com/2026/06/22/a-local-claude-code-redux"}]}</script></head>
   
@@ -905,6 +905,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="llama.cpp">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cuda-toolkit-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CUDA Toolkit First
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#official-quick-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Official Quick Start
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1182,6 +1210,13 @@
                       </div>
                     </li>
                     
+                      <li class="md-nav__item">
+                        <div class="md-nav__link">
+                          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 13h1.5v2.82l2.44 1.41-.75 1.3L15 16.69zm4-5H5v11h4.67c-.43-.91-.67-1.93-.67-3a7 7 0 0 1 7-7c1.07 0 2.09.24 3 .67zM5 21a2 2 0 0 1-2-2V5c0-1.11.89-2 2-2h1V1h2v2h8V1h2v2h1a2 2 0 0 1 2 2v6.1c1.24 1.26 2 2.99 2 4.9a7 7 0 0 1-7 7c-1.91 0-3.64-.76-4.9-2zm11-9.85A4.85 4.85 0 0 0 11.15 16c0 2.68 2.17 4.85 4.85 4.85A4.85 4.85 0 0 0 20.85 16c0-2.68-2.17-4.85-4.85-4.85"/></svg>
+                          <time datetime="2026-11-29 00:00:00+00:00" class="md-ellipsis">November 29, 2026</time>
+                        </div>
+                      </li>
+                    
                     
                       <li class="md-nav__item">
                         <div class="md-nav__link">
@@ -1200,7 +1235,7 @@
                           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a8 8 0 0 0 8-8 8 8 0 0 0-8-8 8 8 0 0 0-8 8 8 8 0 0 0 8 8m0-18a10 10 0 0 1 10 10 10 10 0 0 1-10 10C6.47 22 2 17.5 2 12A10 10 0 0 1 12 2m.5 5v5.25l4.5 2.67-.75 1.23L11 13V7z"/></svg>
                           <span class="md-ellipsis">
                             
-                              10 min read
+                              11 min read
                             
                           </span>
                         </div>
@@ -1250,145 +1285,163 @@
 <blockquote>
 <p>"It is not the strongest or the most intelligent who will survive but those who can best manage change." - Charles Darwin</p>
 </blockquote>
-<p>Hello data delvers! It's been some time but I'm back with more delves! In the time since my <a href="../../02/22/a-local-claude-code.html">previous delve</a> the landscape for local llm development has already shifted quite a bit so I want to come back with a refreshed setup guide!</p>
+<p>Hello data delvers! It's been some time but I'm back with more delves! In the time since my <a href="../../02/22/a-local-claude-code.html">previous delve</a> the landscape for local LLM development has already shifted quite a bit so I want to come back with a refreshed setup guide!</p>
 <!-- more -->
 
 <h2 id="llamacpp">llama.cpp</h2>
-<p>I recently read an <a href="https://sleepingrobots.com/dreams/stop-using-ollama/">opinion piece</a> by Zetaphor around the history of Ollama which I found quite compelling, as a result I resolved to shift my local setup to <code>llama.cpp</code> which thankfully was not all that complicated.</p>
-<p>To get started, use your <a href="https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md">installer of choice</a> to install <code>llama.cpp</code> on your machine.</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>winget<span class="w"> </span>install<span class="w"> </span>llama.cpp
-</span></code></pre></div>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Since I use WSL as my primary dev environment I will be installing <code>llama.cpp</code> on <em>Windows</em> with <code>winget</code> and then connecting to WSL over a local network. This ensures that the model will have full access to all of my system RAM and GPU memory.</p>
+<p>The original version of this post recommended using <code>winget</code> to install <code>llama.cpp</code>. It has since been discovered that this does not use the CUDA backend on NVIDIA GPUs, causing a <em>5x</em> performance degradation. The post has since been updated to reflect new guidance that leverages CUDA when available.</p>
+</div>
+<p>I recently read an <a href="https://sleepingrobots.com/dreams/stop-using-ollama/">opinion piece</a> by Zetaphor about the history of Ollama, which I found quite compelling. As a result, I resolved to shift my local setup to <code>llama.cpp</code> which thankfully was not all that complicated.</p>
+<h3 id="cuda-toolkit-first">CUDA Toolkit First</h3>
+<p>If you have an NVIDIA GPU, before installing <code>llama.cpp</code>, you will want to make sure it actually uses the <strong>CUDA</strong> backend. To do this first install the CUDA Toolkit for your GPU from <a href="https://developer.nvidia.com/cuda-downloads">NVIDIA's downloads page</a>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If you do not install the CUDA Toolkit, <code>llama.cpp</code> will default to the Vulkan backend, which may be up to <em>5x</em> slower.</p>
+</div>
+<h3 id="official-quick-start">Official Quick Start</h3>
+<p>Now install <code>llama.cpp</code> using the official quick start script from the <a href="https://github.com/ggml-org/llama.cpp#quick-start">README</a>:</p>
+<div class="language-powershell highlight"><span class="filename">Windows</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">irm </span><span class="n">https</span><span class="p">://</span><span class="n">llama</span><span class="p">.</span><span class="n">app</span><span class="p">/</span><span class="n">install</span><span class="p">.</span><span class="n">ps1</span> <span class="p">|</span> <span class="nb">iex</span>
+</span></code></pre></div>
+<div class="language-bash highlight"><span class="filename">Linux or Mac</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>curl<span class="w"> </span>-LsSf<span class="w"> </span>https://llama.app/install.sh<span class="w"> </span><span class="p">|</span><span class="w"> </span>sh
+</span></code></pre></div>
+<p>The script detects your GPU, selects the CUDA backend when the Toolkit is installed, and drops a ready-to-use <code>llama</code> binary (with <code>cli</code> and <code>serve</code> subcommands) straight into your <code>PATH</code> — no manual build required.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Since I use WSL as my primary dev environment, I will be installing <code>llama.cpp</code> on <em>Windows</em> with the quick start script above and then connecting to it from WSL over the local network. This ensures that the model will have full access to all of my system RAM and GPU memory.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>When the server starts up later, confirm the CUDA backend is actually in use by running <code>llama cli --list-devices</code>; you should see your GPU listed under <code>CUDA</code>. If you see <code>Vulkan</code> instead, the Toolkit wasn't detected: install it, then re-run the quick start script with <code>FORCE_UPDATE=1</code> set so it probes your hardware again.</p>
 </div>
 <h2 id="even-more-llms">Even More LLMs</h2>
-<p>Since we are now using <code>llama.cpp</code> we have full access to the enormous library of models available on <a href="https://huggingface.co/">Hugging Face</a>, since our last delve, some of the new models that have come out are:</p>
+<p>Since we are now using <code>llama.cpp</code> we have full access to the enormous library of models available on <a href="https://huggingface.co/">Hugging Face</a>. Since our last delve, some new models that have come out are:</p>
 <ul>
 <li>
 <p><a href="https://huggingface.co/Qwen/Qwen3.6-27B">Qwen3.6</a> - Positioned as the specialist for agentic, repository-level coding, this model series (27B dense / 35B MoE) from Alibaba differentiates itself by natively preserving its internal reasoning context across multi-turn conversations, preventing the cognitive degradation often seen in iterative development cycles.</p>
 </li>
 <li>
-<p><a href="https://huggingface.co/google/gemma-4-12B">Gemma 4</a> - Designed for extreme intelligence-per-parameter efficiency across diverse hardware, this multimodal family from Google spans from light on-device models up to a 31B dense variant, using per-layer embeddings to keep memory usage low while matching the knowledge footprint of much heavier models</p>
+<p><a href="https://huggingface.co/google/gemma-4-12B">Gemma 4</a> - Designed for extreme intelligence-per-parameter efficiency across diverse hardware, this multimodal family from Google spans from light on-device models up to a 31B dense variant, using per-layer embeddings to keep memory usage low while matching the knowledge footprint of much heavier models.</p>
 </li>
 <li>
 <p><a href="https://huggingface.co/mistralai/Mistral-Medium-3.5-128B">Mistral Medium 3.5</a> - Serves as the high-capacity, unified enterprise engine (128B dense) that merges previously separate chat, math, and code architectures into one powerhouse; unlike the other two, it features configurable test-time compute, allowing you to scale its reasoning effort up for heavy asynchronous agent workflows or down for rapid-fire chat.</p>
 </li>
 </ul>
-<p>Now if that all sounded like AI-generated, uninterpretable jargon, that's because it was! In practice, I recommend reading up on each of the current models on resources such as <a href="https://www.reddit.com/r/LocalLLM/">r/LocalLLM</a> to get a feel for what the community finds each model useful for.</p>
-<p>After doing some of my own research I decided to select the <code>Gemma4</code> family of models for my current setup.</p>
+<p>Now, if that all sounded like AI-generated, uninterpretable jargon, that's because it was! In practice, I recommend reading up on each of the current models on resources such as <a href="https://www.reddit.com/r/LocalLLM/">r/LocalLLM</a> to get a feel for what the community finds each model useful for.</p>
+<p>After doing some of my own research, I decided to select the <code>Gemma 4</code> family of models for my current setup.</p>
 <h2 id="community-for-the-win">Community For The Win!</h2>
-<p>One of the best parts about the Hugging Face community is that individuals often release optimized versions of models for specific tasks. For example, Yuxin Lu has created fine-tuned variants of the Gemma 4 12B model specifically for coding which you can grab <a href="https://huggingface.co/yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF">here</a>!</p>
+<p>One of the best parts about the Hugging Face community is that individuals often release optimized versions of models for specific tasks. For example, Yuxin Lu has created fine-tuned variants of the Gemma 4 12B model specifically for coding, which you can grab <a href="https://huggingface.co/yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF">here</a>!</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
-<p>I'd be sure to do your own research before using community models to ensure they are safe.</p>
+<p>Be sure to do your own research before using community models to ensure they are safe.</p>
 </div>
 <h2 id="quant-selection">Quant Selection</h2>
 <p>One of the best ways to fit a large model on your local device is to use quantization. When a model is trained, its weights are saved in a high-precision format, typically BF16 or FP16 (16-bit floating-point numbers). Quantization compresses these weights into lower-bit integers (such as 4-bit, 6-bit, or 8-bit).</p>
-<p>Models often have a suffix to indicate what level of quantization was used to produce them such as <code>Q4_K_M</code>. These are colloquially referred to as "Quants" of a model. This is comprised of 3 parts:</p>
+<p>Models often have a suffix to indicate what level of quantization was used to produce them, such as <code>Q4_K_M</code>. These are colloquially referred to as "Quants" of a model. This is comprised of 3 parts:</p>
 <ol>
 <li>
 <p>Bit Depth (<code>Q4</code>, <code>Q6</code>, <code>Q8</code>) — How many bits are used to store each weight; a lower number indicates higher compression and more performance loss.</p>
 </li>
 <li>
-<p>Quantization Method (<code>K</code>) — The method used to produce the quantization. <code>K</code> is the typical modern standard, though other older variants such as <code>0</code> exist as well.</p>
+<p>Quantization Method (<code>K</code>) — The method used to produce the quantization. <code>K</code> is the typical modern standard, though older variants such as <code>0</code> exist as well.</p>
 </li>
 <li>
-<p>Granularity (<code>M</code>) — Particularly with <code>K</code> Quants, you will see a suffix indicating its size (<code>S</code>, <code>M</code>, <code>L</code>), indicating the level of compression within that bit-depth.</p>
+<p>Granularity (<code>M</code>) — Particularly with <code>K</code> Quants, you will see a suffix (<code>S</code>, <code>M</code>, or <code>L</code>) indicating the level of compression within that bit-depth.</p>
 </li>
 </ol>
-<p>With all that being said <code>Q4_K_M</code> tends to be the most popular size of quantization at it usually strikes a balance between required GPU memory size and model performance.</p>
+<p>With all that being said, <code>Q4_K_M</code> tends to be the most popular quantization size as it usually strikes a balance between required GPU memory size and model performance.</p>
 <h2 id="launch">Launch 🚀</h2>
 <p>Once you've selected your model and quant size, the next step is to create a launch script. Here is the one (for PowerShell) that I'm using below:</p>
-<div class="language-powershell highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">Start-Gemma4.ps1</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
-<span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
-<span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
-<span class="normal"><a href="#__codelineno-1-4"> 4</a></span>
-<span class="normal"><a href="#__codelineno-1-5"> 5</a></span>
-<span class="normal"><a href="#__codelineno-1-6"> 6</a></span>
-<span class="normal"><a href="#__codelineno-1-7"> 7</a></span>
-<span class="normal"><a href="#__codelineno-1-8"> 8</a></span>
-<span class="normal"><a href="#__codelineno-1-9"> 9</a></span>
-<span class="normal"><a href="#__codelineno-1-10">10</a></span>
-<span class="normal"><a href="#__codelineno-1-11">11</a></span>
-<span class="normal"><a href="#__codelineno-1-12">12</a></span>
-<span class="normal"><a href="#__codelineno-1-13">13</a></span>
-<span class="normal"><a href="#__codelineno-1-14">14</a></span>
-<span class="normal"><a href="#__codelineno-1-15">15</a></span>
-<span class="normal"><a href="#__codelineno-1-16">16</a></span>
-<span class="normal"><a href="#__codelineno-1-17">17</a></span>
-<span class="normal"><a href="#__codelineno-1-18">18</a></span>
-<span class="normal"><a href="#__codelineno-1-19">19</a></span>
-<span class="normal"><a href="#__codelineno-1-20">20</a></span>
-<span class="normal"><a href="#__codelineno-1-21">21</a></span>
-<span class="normal"><a href="#__codelineno-1-22">22</a></span>
-<span class="normal"><a href="#__codelineno-1-23">23</a></span>
-<span class="normal"><a href="#__codelineno-1-24">24</a></span>
-<span class="normal"><a href="#__codelineno-1-25">25</a></span>
-<span class="normal"><a href="#__codelineno-1-26">26</a></span>
-<span class="normal"><a href="#__codelineno-1-27">27</a></span>
-<span class="normal"><a href="#__codelineno-1-28">28</a></span>
-<span class="normal"><a href="#__codelineno-1-29">29</a></span>
-<span class="normal"><a href="#__codelineno-1-30">30</a></span>
-<span class="normal"><a href="#__codelineno-1-31">31</a></span>
-<span class="normal"><a href="#__codelineno-1-32">32</a></span>
-<span class="normal"><a href="#__codelineno-1-33">33</a></span>
-<span class="normal"><a href="#__codelineno-1-34">34</a></span>
-<span class="normal"><a href="#__codelineno-1-35">35</a></span>
-<span class="normal"><a href="#__codelineno-1-36">36</a></span>
-<span class="normal"><a href="#__codelineno-1-37">37</a></span>
-<span class="normal"><a href="#__codelineno-1-38">38</a></span>
-<span class="normal"><a href="#__codelineno-1-39">39</a></span>
-<span class="normal"><a href="#__codelineno-1-40">40</a></span>
-<span class="normal"><a href="#__codelineno-1-41">41</a></span>
-<span class="normal"><a href="#__codelineno-1-42">42</a></span>
-<span class="normal"><a href="#__codelineno-1-43">43</a></span>
-<span class="normal"><a href="#__codelineno-1-44">44</a></span>
-<span class="normal"><a href="#__codelineno-1-45">45</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="cm">&lt;#</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="sd">.SYNOPSIS</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="cm">    Starts a highly optimized llama-server instance for Claude Code using Gemma 4 Q4_K_M.</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="sd">.DESCRIPTION</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="cm">    Allocates a 64K context window completely on your RTX 4090 (24GB VRAM),</span>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6"></a><span class="cm">    safeguards port 11434 from Ollama collisions, and enforces proper multi-line escaping.</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="cm">#&gt;</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8"></a>
-</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9"></a><span class="c"># 1. Port Safety Check (Ensure local Ollama isn&#39;t occupying the backend)</span>
-</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10"></a><span class="nv">$PortToCheck</span> <span class="p">=</span> <span class="n">11434</span>
-</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11"></a><span class="nv">$ActivePort</span> <span class="p">=</span> <span class="nb">Get-NetTCPConnection</span> <span class="n">-LocalPort</span> <span class="nv">$PortToCheck</span> <span class="n">-ErrorAction</span> <span class="n">SilentlyContinue</span>
-</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12"></a>
-</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13"></a><span class="k">if</span> <span class="p">(</span><span class="nv">$ActivePort</span><span class="p">)</span> <span class="p">{</span>
-</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14"></a>    <span class="nb">Write-Warning</span> <span class="s2">&quot;⚠️ Port $PortToCheck is already in use by another application (likely native Ollama).&quot;</span>
-</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15"></a>    <span class="nb">Write-Warning</span> <span class="s2">&quot;Please close Ollama from your Windows system tray before running this llama-server script.&quot;</span>
-</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16"></a>    <span class="nb">Read-Host</span> <span class="s2">&quot;Press Enter to exit...&quot;</span>
-</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17"></a>    <span class="n">exit</span>
-</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18"></a><span class="p">}</span>
-</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19"></a>
-</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20"></a><span class="c"># 2. Server Parameter Definitions</span>
-</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21"></a><span class="nv">$RepoID</span>      <span class="p">=</span> <span class="s2">&quot;yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF&quot;</span>
-</span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22"></a><span class="nv">$ModelFile</span>   <span class="p">=</span> <span class="s2">&quot;gemma4-v2-Q4_K_M.gguf&quot;</span>
-</span><span id="__span-1-23"><a id="__codelineno-1-23" name="__codelineno-1-23"></a><span class="nv">$ModelAlias</span>  <span class="p">=</span> <span class="s2">&quot;gemma4&quot;</span>
-</span><span id="__span-1-24"><a id="__codelineno-1-24" name="__codelineno-1-24"></a><span class="nv">$ContextSize</span> <span class="p">=</span> <span class="n">65536</span>
-</span><span id="__span-1-25"><a id="__codelineno-1-25" name="__codelineno-1-25"></a><span class="nv">$GPULayers</span>   <span class="p">=</span> <span class="n">99</span>
-</span><span id="__span-1-26"><a id="__codelineno-1-26" name="__codelineno-1-26"></a><span class="nv">$HostAddress</span> <span class="p">=</span> <span class="s2">&quot;0.0.0.0&quot;</span>
-</span><span id="__span-1-27"><a id="__codelineno-1-27" name="__codelineno-1-27"></a>
-</span><span id="__span-1-28"><a id="__codelineno-1-28" name="__codelineno-1-28"></a><span class="nb">Write-Host</span> <span class="s2">&quot;🚀 Launching Local Gemma 4 Engine (64K Context) on RTX 4090...&quot;</span> <span class="n">-ForegroundColor</span> <span class="n">Cyan</span>
-</span><span id="__span-1-29"><a id="__codelineno-1-29" name="__codelineno-1-29"></a>
-</span><span id="__span-1-30"><a id="__codelineno-1-30" name="__codelineno-1-30"></a><span class="c"># 3. Execution Block</span>
-</span><span id="__span-1-31"><a id="__codelineno-1-31" name="__codelineno-1-31"></a><span class="n">llama-server</span> <span class="p">`</span>
-</span><span id="__span-1-32"><a id="__codelineno-1-32" name="__codelineno-1-32"></a>  <span class="n">-hf</span> <span class="nv">$RepoID</span> <span class="p">`</span>
-</span><span id="__span-1-33"><a id="__codelineno-1-33" name="__codelineno-1-33"></a>  <span class="n">-m</span> <span class="nv">$ModelFile</span> <span class="p">`</span>
-</span><span id="__span-1-34"><a id="__codelineno-1-34" name="__codelineno-1-34"></a>  <span class="p">-</span><span class="n">-alias</span> <span class="nv">$ModelAlias</span> <span class="p">`</span>
-</span><span id="__span-1-35"><a id="__codelineno-1-35" name="__codelineno-1-35"></a>  <span class="p">-</span><span class="n">-ctx-size</span> <span class="nv">$ContextSize</span> <span class="p">`</span>
-</span><span id="__span-1-36"><a id="__codelineno-1-36" name="__codelineno-1-36"></a>  <span class="n">-ngl</span> <span class="nv">$GPULayers</span> <span class="p">`</span>
-</span><span id="__span-1-37"><a id="__codelineno-1-37" name="__codelineno-1-37"></a>  <span class="n">-fa</span> <span class="n">on</span> <span class="p">`</span>
-</span><span id="__span-1-38"><a id="__codelineno-1-38" name="__codelineno-1-38"></a>  <span class="p">-</span><span class="n">-cache-type-k</span> <span class="n">q8_0</span> <span class="p">`</span>
-</span><span id="__span-1-39"><a id="__codelineno-1-39" name="__codelineno-1-39"></a>  <span class="p">-</span><span class="n">-cache-type-v</span> <span class="n">q4_0</span> <span class="p">`</span>
-</span><span id="__span-1-40"><a id="__codelineno-1-40" name="__codelineno-1-40"></a>  <span class="p">-</span><span class="n">-jinja</span> <span class="p">`</span>
-</span><span id="__span-1-41"><a id="__codelineno-1-41" name="__codelineno-1-41"></a>  <span class="p">-</span><span class="n">-temp</span> <span class="n">1</span><span class="p">.</span><span class="n">0</span> <span class="p">`</span>
-</span><span id="__span-1-42"><a id="__codelineno-1-42" name="__codelineno-1-42"></a>  <span class="p">-</span><span class="n">-top-p</span> <span class="n">0</span><span class="p">.</span><span class="n">95</span> <span class="p">`</span>
-</span><span id="__span-1-43"><a id="__codelineno-1-43" name="__codelineno-1-43"></a>  <span class="p">-</span><span class="n">-top-k</span> <span class="n">64</span> <span class="p">`</span>
-</span><span id="__span-1-44"><a id="__codelineno-1-44" name="__codelineno-1-44"></a>  <span class="p">-</span><span class="n">-host</span> <span class="nv">$HostAddress</span> <span class="p">`</span>
-</span><span id="__span-1-45"><a id="__codelineno-1-45" name="__codelineno-1-45"></a>  <span class="p">-</span><span class="n">-port</span> <span class="nv">$PortToCheck</span>
+<div class="language-powershell highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">Start-Gemma4.ps1</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-2-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-2-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-2-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-2-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-2-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-2-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-2-10">10</a></span>
+<span class="normal"><a href="#__codelineno-2-11">11</a></span>
+<span class="normal"><a href="#__codelineno-2-12">12</a></span>
+<span class="normal"><a href="#__codelineno-2-13">13</a></span>
+<span class="normal"><a href="#__codelineno-2-14">14</a></span>
+<span class="normal"><a href="#__codelineno-2-15">15</a></span>
+<span class="normal"><a href="#__codelineno-2-16">16</a></span>
+<span class="normal"><a href="#__codelineno-2-17">17</a></span>
+<span class="normal"><a href="#__codelineno-2-18">18</a></span>
+<span class="normal"><a href="#__codelineno-2-19">19</a></span>
+<span class="normal"><a href="#__codelineno-2-20">20</a></span>
+<span class="normal"><a href="#__codelineno-2-21">21</a></span>
+<span class="normal"><a href="#__codelineno-2-22">22</a></span>
+<span class="normal"><a href="#__codelineno-2-23">23</a></span>
+<span class="normal"><a href="#__codelineno-2-24">24</a></span>
+<span class="normal"><a href="#__codelineno-2-25">25</a></span>
+<span class="normal"><a href="#__codelineno-2-26">26</a></span>
+<span class="normal"><a href="#__codelineno-2-27">27</a></span>
+<span class="normal"><a href="#__codelineno-2-28">28</a></span>
+<span class="normal"><a href="#__codelineno-2-29">29</a></span>
+<span class="normal"><a href="#__codelineno-2-30">30</a></span>
+<span class="normal"><a href="#__codelineno-2-31">31</a></span>
+<span class="normal"><a href="#__codelineno-2-32">32</a></span>
+<span class="normal"><a href="#__codelineno-2-33">33</a></span>
+<span class="normal"><a href="#__codelineno-2-34">34</a></span>
+<span class="normal"><a href="#__codelineno-2-35">35</a></span>
+<span class="normal"><a href="#__codelineno-2-36">36</a></span>
+<span class="normal"><a href="#__codelineno-2-37">37</a></span>
+<span class="normal"><a href="#__codelineno-2-38">38</a></span>
+<span class="normal"><a href="#__codelineno-2-39">39</a></span>
+<span class="normal"><a href="#__codelineno-2-40">40</a></span>
+<span class="normal"><a href="#__codelineno-2-41">41</a></span>
+<span class="normal"><a href="#__codelineno-2-42">42</a></span>
+<span class="normal"><a href="#__codelineno-2-43">43</a></span>
+<span class="normal"><a href="#__codelineno-2-44">44</a></span>
+<span class="normal"><a href="#__codelineno-2-45">45</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="cm">&lt;#</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="sd">.SYNOPSIS</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="cm">    Starts a highly optimized `llama serve` instance for Claude Code using Gemma 4 Q4_K_M.</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="sd">.DESCRIPTION</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="cm">    Allocates a 64K context window completely on your RTX 4090 (24GB VRAM),</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6"></a><span class="cm">    safeguards port 11434 from Ollama collisions, and enforces proper multi-line escaping.</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="cm">#&gt;</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8"></a>
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9"></a><span class="c"># 1. Port Safety Check (Ensure local Ollama isn&#39;t occupying the backend)</span>
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10"></a><span class="nv">$PortToCheck</span> <span class="p">=</span> <span class="n">11434</span>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11"></a><span class="nv">$ActivePort</span> <span class="p">=</span> <span class="nb">Get-NetTCPConnection</span> <span class="n">-LocalPort</span> <span class="nv">$PortToCheck</span> <span class="n">-ErrorAction</span> <span class="n">SilentlyContinue</span>
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12"></a>
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13"></a><span class="k">if</span> <span class="p">(</span><span class="nv">$ActivePort</span><span class="p">)</span> <span class="p">{</span>
+</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14"></a>    <span class="nb">Write-Warning</span> <span class="s2">&quot;⚠️ Port $PortToCheck is already in use by another application (likely native Ollama).&quot;</span>
+</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15"></a>    <span class="nb">Write-Warning</span> <span class="s2">&quot;Please close Ollama from your Windows system tray before running this script.&quot;</span>
+</span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16"></a>    <span class="nb">Read-Host</span> <span class="s2">&quot;Press Enter to exit...&quot;</span>
+</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17"></a>    <span class="n">exit</span>
+</span><span id="__span-2-18"><a id="__codelineno-2-18" name="__codelineno-2-18"></a><span class="p">}</span>
+</span><span id="__span-2-19"><a id="__codelineno-2-19" name="__codelineno-2-19"></a>
+</span><span id="__span-2-20"><a id="__codelineno-2-20" name="__codelineno-2-20"></a><span class="c"># 2. Server Parameter Definitions</span>
+</span><span id="__span-2-21"><a id="__codelineno-2-21" name="__codelineno-2-21"></a><span class="nv">$RepoID</span>      <span class="p">=</span> <span class="s2">&quot;yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF&quot;</span>
+</span><span id="__span-2-22"><a id="__codelineno-2-22" name="__codelineno-2-22"></a><span class="nv">$ModelFile</span>   <span class="p">=</span> <span class="s2">&quot;gemma4-v2-Q4_K_M.gguf&quot;</span>
+</span><span id="__span-2-23"><a id="__codelineno-2-23" name="__codelineno-2-23"></a><span class="nv">$ModelAlias</span>  <span class="p">=</span> <span class="s2">&quot;gemma4&quot;</span>
+</span><span id="__span-2-24"><a id="__codelineno-2-24" name="__codelineno-2-24"></a><span class="nv">$ContextSize</span> <span class="p">=</span> <span class="n">65536</span>
+</span><span id="__span-2-25"><a id="__codelineno-2-25" name="__codelineno-2-25"></a><span class="nv">$GPULayers</span>   <span class="p">=</span> <span class="n">99</span>
+</span><span id="__span-2-26"><a id="__codelineno-2-26" name="__codelineno-2-26"></a><span class="nv">$HostAddress</span> <span class="p">=</span> <span class="s2">&quot;0.0.0.0&quot;</span>
+</span><span id="__span-2-27"><a id="__codelineno-2-27" name="__codelineno-2-27"></a>
+</span><span id="__span-2-28"><a id="__codelineno-2-28" name="__codelineno-2-28"></a><span class="nb">Write-Host</span> <span class="s2">&quot;🚀 Launching Local Gemma 4 Engine (64K Context) on RTX 4090...&quot;</span> <span class="n">-ForegroundColor</span> <span class="n">Cyan</span>
+</span><span id="__span-2-29"><a id="__codelineno-2-29" name="__codelineno-2-29"></a>
+</span><span id="__span-2-30"><a id="__codelineno-2-30" name="__codelineno-2-30"></a><span class="c"># 3. Execution Block</span>
+</span><span id="__span-2-31"><a id="__codelineno-2-31" name="__codelineno-2-31"></a><span class="n">llama</span> <span class="n">serve</span> <span class="p">`</span>
+</span><span id="__span-2-32"><a id="__codelineno-2-32" name="__codelineno-2-32"></a>  <span class="n">-hf</span> <span class="nv">$RepoID</span> <span class="p">`</span>
+</span><span id="__span-2-33"><a id="__codelineno-2-33" name="__codelineno-2-33"></a>  <span class="n">-m</span> <span class="nv">$ModelFile</span> <span class="p">`</span>
+</span><span id="__span-2-34"><a id="__codelineno-2-34" name="__codelineno-2-34"></a>  <span class="p">-</span><span class="n">-alias</span> <span class="nv">$ModelAlias</span> <span class="p">`</span>
+</span><span id="__span-2-35"><a id="__codelineno-2-35" name="__codelineno-2-35"></a>  <span class="p">-</span><span class="n">-ctx-size</span> <span class="nv">$ContextSize</span> <span class="p">`</span>
+</span><span id="__span-2-36"><a id="__codelineno-2-36" name="__codelineno-2-36"></a>  <span class="n">-ngl</span> <span class="nv">$GPULayers</span> <span class="p">`</span>
+</span><span id="__span-2-37"><a id="__codelineno-2-37" name="__codelineno-2-37"></a>  <span class="n">-fa</span> <span class="n">on</span> <span class="p">`</span>
+</span><span id="__span-2-38"><a id="__codelineno-2-38" name="__codelineno-2-38"></a>  <span class="p">-</span><span class="n">-cache-type-k</span> <span class="n">q8_0</span> <span class="p">`</span>
+</span><span id="__span-2-39"><a id="__codelineno-2-39" name="__codelineno-2-39"></a>  <span class="p">-</span><span class="n">-cache-type-v</span> <span class="n">q4_0</span> <span class="p">`</span>
+</span><span id="__span-2-40"><a id="__codelineno-2-40" name="__codelineno-2-40"></a>  <span class="p">-</span><span class="n">-jinja</span> <span class="p">`</span>
+</span><span id="__span-2-41"><a id="__codelineno-2-41" name="__codelineno-2-41"></a>  <span class="p">-</span><span class="n">-temp</span> <span class="n">1</span><span class="p">.</span><span class="n">0</span> <span class="p">`</span>
+</span><span id="__span-2-42"><a id="__codelineno-2-42" name="__codelineno-2-42"></a>  <span class="p">-</span><span class="n">-top-p</span> <span class="n">0</span><span class="p">.</span><span class="n">95</span> <span class="p">`</span>
+</span><span id="__span-2-43"><a id="__codelineno-2-43" name="__codelineno-2-43"></a>  <span class="p">-</span><span class="n">-top-k</span> <span class="n">64</span> <span class="p">`</span>
+</span><span id="__span-2-44"><a id="__codelineno-2-44" name="__codelineno-2-44"></a>  <span class="p">-</span><span class="n">-host</span> <span class="nv">$HostAddress</span> <span class="p">`</span>
+</span><span id="__span-2-45"><a id="__codelineno-2-45" name="__codelineno-2-45"></a>  <span class="p">-</span><span class="n">-port</span> <span class="nv">$PortToCheck</span>
 </span></code></pre></div></td></tr></table></div>
 <p>Here's a brief breakdown of the flags:</p>
 <h3 id="model-source-management">Model &amp; Source Management</h3>
@@ -1396,15 +1449,15 @@
 <ul>
 <li>
 <p><code>-hf "yuxinlu1/gemma-4-..."</code> (Hugging Face Repository)
-    Automatically check the Hugging Face Hub for the specified repository layout. If the model isn't found in your local ~/.cache/huggingface/ directory, it downloads it on the fly.</p>
+    Automatically checks the Hugging Face Hub for the specified repository. If the model isn't found in your local ~/.cache/huggingface/ directory, it downloads it on the fly.</p>
 </li>
 <li>
 <p><code>-m "gemma4-v2-Q4_K_M.gguf"</code> (Model File)
-    Specifies the target file name to execute from within that Hugging Face repository snapshot.</p>
+    Specifies the target file name to load from within that Hugging Face repository snapshot.</p>
 </li>
 <li>
 <p><code>--alias "gemma4"</code> (Model API Name)
-    Names the endpoint's internal route. This is critical for tooling compatibility. When an agent like Claude Code hits your server requesting a model named gemma4, this flag ensures the server says, "Yes, that's me."</p>
+    Names the endpoint's internal route. This is critical for tooling compatibility. When an agent like Claude Code hits your server requesting a model named <code>gemma4</code>, this flag ensures the server says, "Yes, that's me."</p>
 </li>
 </ul>
 <h3 id="hardware-allocation-speed-levers">Hardware Allocation &amp; Speed Levers</h3>
@@ -1428,7 +1481,7 @@
 </li>
 <li>
 <p><code>--cache-type-v q4_0</code> (Value Cache Quantization)
-    Squeezes the "Value" states down to a tight 4-bit footprint. Values are mathematically more forgiving of compression. Combining this with 8-bit Keys cuts the total 64K KV cache size by roughly 40%, giving gigabytes of physical overhead.</p>
+    Squeezes the "Value" states down to a tight 4-bit footprint. Values are mathematically more forgiving of compression. Combining this with 8-bit Keys cuts the total 64K KV cache size by roughly 40%, freeing up gigabytes of VRAM.</p>
 </li>
 </ul>
 <h3 id="context-size-architecture">Context Size Architecture</h3>
@@ -1440,7 +1493,7 @@
 </li>
 <li>
 <p><code>--jinja</code> (Native Template Processing)
-    Forces llama-server to compile and parse the model's internal formatting wrappers using native Jinja templating engine syntax. This is the exact lever that explicitly stops frontends from stripping out Gemma 4's custom <thinking> tokens, preserving its local reasoning capabilities.</p>
+    Forces <code>llama serve</code> to compile and parse the model's internal formatting wrappers using native Jinja templating engine syntax. This is the exact lever that explicitly stops frontends from stripping out Gemma 4's custom <code>&lt;thinking&gt;</code> tokens, preserving its local reasoning capabilities.</p>
 </li>
 </ul>
 <h3 id="sampling-generation-dynamics">Sampling &amp; Generation Dynamics</h3>
@@ -1452,11 +1505,11 @@
 </li>
 <li>
 <p><code>--top-p 0.95</code> (Nucleus Sampling)
-    Tells the model to only consider the pool of potential words that make up the top 95% of cumulative probability. This strips away completely chaotic, irrelevant words from entering the output generation.</p>
+    Tells the model to only consider the pool of potential words that make up the top 95% of cumulative probability. This keeps completely chaotic, irrelevant words from entering the output.</p>
 </li>
 <li>
 <p><code>--top-k 64</code> (Token Cutoff)
-    Limits the selection pool to a maximum of the 64 most likely next words. It pairs alongside top_p to keep generation speeds uniform and sharp, clipping long tails of lower-tier tokens.</p>
+    Limits the selection pool to the 64 most likely next words. It pairs alongside top_p to keep generation speeds uniform and sharp, clipping long tails of lower-tier tokens.</p>
 </li>
 </ul>
 <h3 id="network-binding">Network Binding</h3>
@@ -1464,7 +1517,7 @@
 <ul>
 <li>
 <p><code>--host 0.0.0.0</code> (IP Binding)
-    Tells the server to listen on all available network adapters instead of strictly locking down to local loopback (127.0.0.1). This is excellent if you ever need to access the endpoint from a local Docker container, WSL instance, or an external laptop on your home Wi-Fi network.</p>
+    Tells the server to listen on all available network adapters instead of strictly locking down to local loopback (127.0.0.1). This is excellent if you ever need to access the endpoint from a local Docker container, WSL instance, or another laptop on your home Wi-Fi network.</p>
 </li>
 <li>
 <p><code>--port 11434</code> (Port Selection)
@@ -1473,66 +1526,66 @@
 </ul>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
-<p><strong>Do not generate this script by hand!</strong> I used <a href="https://gemini.google.com/app">Gemini</a>, gave it my hardware specifications (RTX 4090), and asked it to produce this script. I would use it as a starting point and prompt an LLM with your hardware specifications to produce an appropriate script for your machine.</p>
+<p><strong>Do not generate this script by hand!</strong> I used <a href="https://gemini.google.com/app">Gemini</a>, gave it my hardware specifications (RTX 4090), and asked it to produce this script. I'd use it as a starting point: prompt an LLM with <em>your</em> hardware specifications to produce an appropriate script for your machine.</p>
 </div>
 <p>You can launch this script by navigating to the directory that contains it and executing:</p>
-<div class="language-powershell highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">.\</span><span class="nb">Start-Gemma4</span><span class="p">.</span><span class="n">ps1</span>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">.\</span><span class="nb">Start-Gemma4</span><span class="p">.</span><span class="n">ps1</span>
 </span></code></pre></div>
 <h2 id="claude-again">Claude (Again)!</h2>
-<p>If you haven't already, your next step is to install <a href="https://code.claude.com/docs/en/overview">Claude Code</a>! On Linux or Mac you can again run a simple shell script:</p>
+<p>If you haven't already, your next step is to install <a href="https://code.claude.com/docs/en/overview">Claude Code</a>! On Linux or Mac, you can run a simple shell script again:</p>
 <p><code>curl -fsSL https://claude.ai/install.sh | bash</code></p>
-<p>We then have to configure Claude to point to the local llama.cpp instance. The easiest way to do this is to modify the Claude <code>settings.json</code> file (by default located at <code>~/.claude/settings.json</code>) to add in the following configuration:</p>
-<div class="language-json highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">~/.claude/settings.json</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
-<span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
-<span class="normal"><a href="#__codelineno-3-3"> 3</a></span>
-<span class="normal"><a href="#__codelineno-3-4"> 4</a></span>
-<span class="normal"><a href="#__codelineno-3-5"> 5</a></span>
-<span class="normal"><a href="#__codelineno-3-6"> 6</a></span>
-<span class="normal"><a href="#__codelineno-3-7"> 7</a></span>
-<span class="normal"><a href="#__codelineno-3-8"> 8</a></span>
-<span class="normal"><a href="#__codelineno-3-9"> 9</a></span>
-<span class="normal"><a href="#__codelineno-3-10">10</a></span>
-<span class="normal"><a href="#__codelineno-3-11">11</a></span>
-<span class="normal"><a href="#__codelineno-3-12">12</a></span>
-<span class="normal"><a href="#__codelineno-3-13">13</a></span>
-<span class="normal"><a href="#__codelineno-3-14">14</a></span>
-<span class="normal"><a href="#__codelineno-3-15">15</a></span>
-<span class="normal"><a href="#__codelineno-3-16">16</a></span>
-<span class="normal"><a href="#__codelineno-3-17">17</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="p">{</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2"></a><span class="w">  </span><span class="nt">&quot;$schema&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://json.schemastore.org/claude-code-settings.json&quot;</span><span class="p">,</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3"></a><span class="w">  </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4"></a><span class="w">    </span><span class="nt">&quot;ANTHROPIC_BASE_URL&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http://localhost:11434&quot;</span><span class="p">,</span>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5"></a><span class="w">    </span><span class="nt">&quot;ANTHROPIC_API_KEY&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;local-llama&quot;</span><span class="p">,</span>
-</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_CODE_AUTO_COMPACT_WINDOW&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;65536&quot;</span><span class="p">,</span>
-</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_CODE_MAX_CONTEXT_TOKENS&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;65536&quot;</span><span class="p">,</span>
-</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_CODE_MAX_OUTPUT_TOKENS&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;4096&quot;</span><span class="p">,</span>
-</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_AUTOCOMPACT_PCT_OVERRIDE&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;75&quot;</span><span class="p">,</span>
-</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10"></a><span class="w">    </span><span class="nt">&quot;API_FORCE_IDLE_TIMEOUT&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;0&quot;</span><span class="p">,</span>
-</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_CODE_SIMPLE&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;1&quot;</span><span class="p">,</span>
-</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;1&quot;</span><span class="p">,</span>
-</span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;1&quot;</span>
-</span><span id="__span-3-14"><a id="__codelineno-3-14" name="__codelineno-3-14"></a><span class="w">  </span><span class="p">},</span>
-</span><span id="__span-3-15"><a id="__codelineno-3-15" name="__codelineno-3-15"></a><span class="w">  </span><span class="nt">&quot;model&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;gemma4[64k]&quot;</span><span class="p">,</span>
-</span><span id="__span-3-16"><a id="__codelineno-3-16" name="__codelineno-3-16"></a><span class="w">  </span><span class="nt">&quot;enabledPlugins&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span>
-</span><span id="__span-3-17"><a id="__codelineno-3-17" name="__codelineno-3-17"></a><span class="p">}</span>
+<p>Then we have to configure Claude to point to the local llama.cpp instance. The easiest way to do this is to modify the Claude <code>settings.json</code> file (by default located at <code>~/.claude/settings.json</code>) to add the following configuration:</p>
+<div class="language-json highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">~/.claude/settings.json</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-4-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-4-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-4-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-4-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-4-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-4-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-4-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-4-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-4-10">10</a></span>
+<span class="normal"><a href="#__codelineno-4-11">11</a></span>
+<span class="normal"><a href="#__codelineno-4-12">12</a></span>
+<span class="normal"><a href="#__codelineno-4-13">13</a></span>
+<span class="normal"><a href="#__codelineno-4-14">14</a></span>
+<span class="normal"><a href="#__codelineno-4-15">15</a></span>
+<span class="normal"><a href="#__codelineno-4-16">16</a></span>
+<span class="normal"><a href="#__codelineno-4-17">17</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1"></a><span class="p">{</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2"></a><span class="w">  </span><span class="nt">&quot;$schema&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://json.schemastore.org/claude-code-settings.json&quot;</span><span class="p">,</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3"></a><span class="w">  </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4"></a><span class="w">    </span><span class="nt">&quot;ANTHROPIC_BASE_URL&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http://localhost:11434&quot;</span><span class="p">,</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5"></a><span class="w">    </span><span class="nt">&quot;ANTHROPIC_API_KEY&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;local-llama&quot;</span><span class="p">,</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_CODE_AUTO_COMPACT_WINDOW&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;65536&quot;</span><span class="p">,</span>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_CODE_MAX_CONTEXT_TOKENS&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;65536&quot;</span><span class="p">,</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_CODE_MAX_OUTPUT_TOKENS&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;4096&quot;</span><span class="p">,</span>
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_AUTOCOMPACT_PCT_OVERRIDE&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;75&quot;</span><span class="p">,</span>
+</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10"></a><span class="w">    </span><span class="nt">&quot;API_FORCE_IDLE_TIMEOUT&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;0&quot;</span><span class="p">,</span>
+</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_CODE_SIMPLE&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;1&quot;</span><span class="p">,</span>
+</span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;1&quot;</span><span class="p">,</span>
+</span><span id="__span-4-13"><a id="__codelineno-4-13" name="__codelineno-4-13"></a><span class="w">    </span><span class="nt">&quot;CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;1&quot;</span>
+</span><span id="__span-4-14"><a id="__codelineno-4-14" name="__codelineno-4-14"></a><span class="w">  </span><span class="p">},</span>
+</span><span id="__span-4-15"><a id="__codelineno-4-15" name="__codelineno-4-15"></a><span class="w">  </span><span class="nt">&quot;model&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;gemma4&quot;</span><span class="p">,</span>
+</span><span id="__span-4-16"><a id="__codelineno-4-16" name="__codelineno-4-16"></a><span class="w">  </span><span class="nt">&quot;enabledPlugins&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span>
+</span><span id="__span-4-17"><a id="__codelineno-4-17" name="__codelineno-4-17"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <p>Here's a breakdown of what each setting does:</p>
 <h3 id="connection-routing">Connection &amp; Routing</h3>
 <ul>
 <li>
 <p><code>"ANTHROPIC_BASE_URL"</code>
-    Points Claude to the local llama.cpp instance instead of the cloud</p>
+    Points Claude to the local llama.cpp instance instead of the cloud.</p>
 </li>
 <li>
 <p><code>"ANTHROPIC_API_KEY"</code>
-    Bypasses the mandatory Claude login</p>
+    Bypasses the mandatory Claude login.</p>
 </li>
 </ul>
 <h3 id="context-window-memory-management">Context Window &amp; Memory Management</h3>
 <ul>
 <li>
 <p><code>"CLAUDE_CODE_AUTO_COMPACT_WINDOW"</code>
-    Set the context capacity in tokens used for auto-compaction calculations. Should be the same as the context window size.</p>
+    Sets the context capacity in tokens used for auto-compaction calculations. Should be the same as the context window size.</p>
 </li>
 <li>
 <p><code>"CLAUDE_CODE_MAX_CONTEXT_TOKENS"</code>
@@ -1559,7 +1612,7 @@
 </li>
 <li>
 <p><code>"CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS"</code>
-    By default, Claude will insert a large amount of context from git into the system prompt every turn, this prevents caching of the prompt and degrades performance, adding this flag disables it.</p>
+    By default, Claude will insert a large amount of context from git into the system prompt every turn. This prevents the prompt from being cached and degrades performance; adding this flag disables it.</p>
 </li>
 <li>
 <p><code>"CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC"</code>
@@ -1567,20 +1620,20 @@
 </li>
 </ul>
 <h3 id="global-target-engine">Global Target Engine</h3>
-<p>"model" defines which model you will use by default. Importantly, it must match the model alias defined in <code>llama.cpp</code>. The <code>[64k]</code> suffix is a hint to Claude as to what the model maximum context window is. This will help Claude not to be overly eager when indexing local filesystems to preserve your context.</p>
+<p>"model" defines which model you will use by default. Importantly, it must match the model alias defined in <code>llama.cpp</code>.</p>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
-<p>Again I recommend going back and forth with <a href="https://gemini.google.com/app">Gemini</a> to find a set of configurations that will work best for your hardware.</p>
+<p>Again, I recommend going back and forth with <a href="https://gemini.google.com/app">Gemini</a> to find a set of configurations that will work best for your hardware.</p>
 </div>
 <p>With Claude configured, open up a shell and type:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>claude
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>claude
 </span></code></pre></div>
 <p><img loading="lazy" alt="Claude-Code-CLI" src="../../../assets/images/figures/delve22/Claude_Code_CLI.webp" /></p>
 <p>Congratulations! You now have a fully-local Claude Code instance backed by llama.cpp!</p>
 <h2 id="vscode-plugin-still-works">VSCode Plugin Still Works!</h2>
 <p>The <a href="https://code.claude.com/docs/en/vs-code">Claude Code VS Code Plugin</a> still works provided you follow the <a href="https://code.claude.com/docs/en/vs-code#use-third-party-providers">steps for using third party providers</a>, namely, disabling the login prompt.</p>
 <p><img loading="lazy" alt="Claude-Code-Plugin" src="../../../assets/images/figures/delve22/Claude_Code_Plugin.webp" /></p>
-<p>With that, you should be good to open up the Claude Code extension and get coding!</p>
+<p>With that, you should be ready to open up the Claude Code extension and get coding!</p>
 <h2 id="additional-reading">Additional Reading</h2>
 <ul>
 <li>
